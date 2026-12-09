@@ -1,6 +1,6 @@
 // The calendar changes at midnight in Ireland (Europe/Dublin).
 // Add photos as photos/YYYY/MM-DD.jpg, e.g. photos/2027/01-01.jpg.
-const PHOTO_START = "2026-12-25";
+const PHOTO_START = "2026-12-09";
 const image = document.getElementById("daily-photo");
 const status = document.getElementById("status");
 
