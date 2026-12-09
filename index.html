@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Daily Photo">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <title>Today's Photo</title>
+</head>
+<body>
+  <main id="viewer" aria-label="Today's photograph">
+    <img id="daily-photo" alt="Today's photograph" hidden>
+    <p id="status" role="status">Loading today's photograph…</p>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
