@@ -20,25 +20,22 @@ function showToday() {
     return;
   }
 
-  const extensions = ["jpg", "jpeg", "png"];
-  const tryExtension = index => {
-    if (index >= extensions.length) {
-      image.hidden = true;
-      status.hidden = false;
-      status.textContent = "Today's photograph isn't available yet. Please check back later.";
-      return;
-    }
-    const src = `./photos/${year}/${month}-${day}.${extensions[index]}`;
-    const testImage = new Image();
-    testImage.onload = () => {
-      image.src = src;
-      image.hidden = false;
-      status.hidden = true;
-    };
-    testImage.onerror = () => tryExtension(index + 1);
-    testImage.src = src;
-  }; 
-  tryExtension(0);
+const src = `./photos/${year}/${month}-${day}.jpg`;
+
+image.onload = () => {
+  image.hidden = false;
+  status.hidden = true;
+};
+
+image.onerror = () => {
+  image.hidden = true;
+  status.hidden = false;
+  status.textContent = "Today's photograph isn't available yet. Please check back later.";
+};
+
+image.src = src;
+
+
 }
 
 showToday();
